@@ -1,0 +1,112 @@
+[
+  {
+    "id": "auction-chicago",
+    "name": "Chicago Auto Auction",
+    "city": "Chicago",
+    "state": "IL",
+    "geo": {
+      "latitude": 41.8781,
+      "longitude": -87.6298
+    }
+  },
+  {
+    "id": "auction-columbus",
+    "name": "Columbus Fair Auto Auction",
+    "city": "Columbus",
+    "state": "OH",
+    "geo": {
+      "latitude": 39.9612,
+      "longitude": -82.9988
+    }
+  },
+  {
+    "id": "auction-indianapolis",
+    "name": "Indianapolis Auto Auction",
+    "city": "Indianapolis",
+    "state": "IN",
+    "geo": {
+      "latitude": 39.7684,
+      "longitude": -86.1581
+    }
+  },
+  {
+    "id": "auction-pittsburgh",
+    "name": "Pittsburgh Auto Auction",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "geo": {
+      "latitude": 40.4406,
+      "longitude": -79.9959
+    }
+  },
+  {
+    "id": "auction-detroit",
+    "name": "Detroit Auto Auction",
+    "city": "Detroit",
+    "state": "MI",
+    "geo": {
+      "latitude": 42.3314,
+      "longitude": -83.0458
+    }
+  },
+  {
+    "id": "auction-cleveland",
+    "name": "Cleveland Auto Auction",
+    "city": "Cleveland",
+    "state": "OH",
+    "geo": {
+      "latitude": 41.4993,
+      "longitude": -81.6944
+    }
+  },
+  {
+    "id": "auction-stlouis",
+    "name": "St. Louis Auto Auction",
+    "city": "St. Louis",
+    "state": "MO",
+    "geo": {
+      "latitude": 38.6270,
+      "longitude": -90.1994
+    }
+  },
+  {
+    "id": "auction-milwaukee",
+    "name": "Milwaukee Auto Auction",
+    "city": "Milwaukee",
+    "state": "WI",
+    "geo": {
+      "latitude": 43.0389,
+      "longitude": -87.9065
+    }
+  },
+  {
+    "id": "auction-cincinnati",
+    "name": "Cincinnati Auto Auction",
+    "city": "Cincinnati",
+    "state": "OH",
+    "geo": {
+      "latitude": 39.1031,
+      "longitude": -84.5120
+    }
+  },
+  {
+    "id": "auction-gary",
+    "name": "Gary Auto Auction",
+    "city": "Gary",
+    "state": "IN",
+    "geo": {
+      "latitude": 41.5934,
+      "longitude": -87.3465
+    }
+  },
+  {
+    "id": "auction-fortwayne",
+    "name": "Fort Wayne Auto Auction",
+    "city": "Fort Wayne",
+    "state": "IN",
+    "geo": {
+      "latitude": 41.0793,
+      "longitude": -85.1394
+    }
+  }
+]

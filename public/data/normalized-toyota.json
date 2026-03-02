@@ -1,0 +1,977 @@
+[
+  {
+    "id": "toyota-0001",
+    "name": "Crown Toyota of Flint",
+    "address": {
+      "streetAddress": "4260 Center Blvd",
+      "addressLocality": "Flint",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.779516",
+      "longitude": "-83.791922"
+    }
+  },
+  {
+    "id": "toyota-0002",
+    "name": "Valley Toyota of Ann Arbor",
+    "address": {
+      "streetAddress": "6401 Grand Road",
+      "addressLocality": "Ann Arbor",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.761633",
+      "longitude": "-83.773766"
+    }
+  },
+  {
+    "id": "toyota-0003",
+    "name": "Prime Toyota of Cleveland",
+    "address": {
+      "streetAddress": "2877 Lincoln Blvd",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.025778",
+      "longitude": "-84.121658"
+    }
+  },
+  {
+    "id": "toyota-0004",
+    "name": "Auto Toyota of Westland",
+    "address": {
+      "streetAddress": "5076 Center Ave",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.608663",
+      "longitude": "-86.115479"
+    }
+  },
+  {
+    "id": "toyota-0005",
+    "name": "Park Toyota of Detroit",
+    "address": {
+      "streetAddress": "7806 Elm St",
+      "addressLocality": "Detroit",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.962174",
+      "longitude": "-87.993057"
+    }
+  },
+  {
+    "id": "toyota-0006",
+    "name": "Sunrise Toyota of Erie",
+    "address": {
+      "streetAddress": "4699 Main Blvd",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.540541",
+      "longitude": "-75.999419"
+    }
+  },
+  {
+    "id": "toyota-0007",
+    "name": "Toyota Toyota of Bloomington",
+    "address": {
+      "streetAddress": "1696 Elm Blvd",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.043302",
+      "longitude": "-86.049733"
+    }
+  },
+  {
+    "id": "toyota-0008",
+    "name": "Crown Toyota of Grand Rapids",
+    "address": {
+      "streetAddress": "8235 Lincoln Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.911419",
+      "longitude": "-85.629516"
+    }
+  },
+  {
+    "id": "toyota-0009",
+    "name": "Prestige Toyota of Joliet",
+    "address": {
+      "streetAddress": "1697 Elm Drive",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.173555",
+      "longitude": "-87.755006"
+    }
+  },
+  {
+    "id": "toyota-0010",
+    "name": "Prime Toyota of Joliet",
+    "address": {
+      "streetAddress": "3946 Washington Blvd",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "42.431353",
+      "longitude": "-91.468211"
+    }
+  },
+  {
+    "id": "toyota-0011",
+    "name": "Prestige Toyota of Joliet",
+    "address": {
+      "streetAddress": "8383 Madison Drive",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.227475",
+      "longitude": "-88.523239"
+    }
+  },
+  {
+    "id": "toyota-0012",
+    "name": "Crown Toyota of Erie",
+    "address": {
+      "streetAddress": "5988 Madison Drive",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.372095",
+      "longitude": "-80.383591"
+    }
+  },
+  {
+    "id": "toyota-0013",
+    "name": "Prestige Toyota of Aurora",
+    "address": {
+      "streetAddress": "3000 Elm Way",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.557411",
+      "longitude": "-87.442629"
+    }
+  },
+  {
+    "id": "toyota-0014",
+    "name": "Prestige Toyota of Columbus",
+    "address": {
+      "streetAddress": "6679 Washington Drive",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.991922",
+      "longitude": "-82.944220"
+    }
+  },
+  {
+    "id": "toyota-0015",
+    "name": "Auto Toyota of Joliet",
+    "address": {
+      "streetAddress": "4071 Oak Blvd",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.197167",
+      "longitude": "-89.655753"
+    }
+  },
+  {
+    "id": "toyota-0016",
+    "name": "Park Toyota of Reading",
+    "address": {
+      "streetAddress": "1333 Park Ave",
+      "addressLocality": "Reading",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.094075",
+      "longitude": "-80.040848"
+    }
+  },
+  {
+    "id": "toyota-0017",
+    "name": "Sunrise Toyota of Racine",
+    "address": {
+      "streetAddress": "2661 Center Drive",
+      "addressLocality": "Racine",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.754093",
+      "longitude": "-86.888033"
+    }
+  },
+  {
+    "id": "toyota-0018",
+    "name": "Crown Toyota of Champaign",
+    "address": {
+      "streetAddress": "9064 Main Blvd",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.927220",
+      "longitude": "-88.486788"
+    }
+  },
+  {
+    "id": "toyota-0019",
+    "name": "Sunrise Toyota of Cleveland",
+    "address": {
+      "streetAddress": "8462 Washington Way",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.761393",
+      "longitude": "-84.704291"
+    }
+  },
+  {
+    "id": "toyota-0020",
+    "name": "Sunset Toyota of Racine",
+    "address": {
+      "streetAddress": "4186 Elm Blvd",
+      "addressLocality": "Racine",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "45.800427",
+      "longitude": "-91.276764"
+    }
+  },
+  {
+    "id": "toyota-0021",
+    "name": "Sunrise Toyota of Philadelphia",
+    "address": {
+      "streetAddress": "2878 Madison Drive",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.197772",
+      "longitude": "-78.333271"
+    }
+  },
+  {
+    "id": "toyota-0022",
+    "name": "Toyota Toyota of Kalamazoo",
+    "address": {
+      "streetAddress": "2723 Oak Road",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.750793",
+      "longitude": "-88.597507"
+    }
+  },
+  {
+    "id": "toyota-0023",
+    "name": "Prestige Toyota of Cleveland",
+    "address": {
+      "streetAddress": "7877 Center Blvd",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.567093",
+      "longitude": "-80.928867"
+    }
+  },
+  {
+    "id": "toyota-0024",
+    "name": "Sunrise Toyota of Philadelphia",
+    "address": {
+      "streetAddress": "8359 Grand Drive",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.996448",
+      "longitude": "-79.186084"
+    }
+  },
+  {
+    "id": "toyota-0025",
+    "name": "Auto Toyota of Kalamazoo",
+    "address": {
+      "streetAddress": "7958 Grand Road",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.284013",
+      "longitude": "-89.216372"
+    }
+  },
+  {
+    "id": "toyota-0026",
+    "name": "Prime Toyota of Champaign",
+    "address": {
+      "streetAddress": "2431 Elm Road",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.668070",
+      "longitude": "-89.089809"
+    }
+  },
+  {
+    "id": "toyota-0027",
+    "name": "Champion Toyota of Naperville",
+    "address": {
+      "streetAddress": "1242 Main Blvd",
+      "addressLocality": "Naperville",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.618811",
+      "longitude": "-90.488785"
+    }
+  },
+  {
+    "id": "toyota-0028",
+    "name": "Prestige Toyota of Erie",
+    "address": {
+      "streetAddress": "5137 Park Way",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.046742",
+      "longitude": "-75.033054"
+    }
+  },
+  {
+    "id": "toyota-0029",
+    "name": "Prestige Toyota of Appleton",
+    "address": {
+      "streetAddress": "4361 Elm Drive",
+      "addressLocality": "Appleton",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "46.372384",
+      "longitude": "-88.081525"
+    }
+  },
+  {
+    "id": "toyota-0030",
+    "name": "Crown Toyota of South Bend",
+    "address": {
+      "streetAddress": "5131 Grand Way",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.111485",
+      "longitude": "-86.097480"
+    }
+  },
+  {
+    "id": "toyota-0031",
+    "name": "Toyota Toyota of Aurora",
+    "address": {
+      "streetAddress": "2115 Grand Way",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.073182",
+      "longitude": "-90.528629"
+    }
+  },
+  {
+    "id": "toyota-0032",
+    "name": "Crown Toyota of Rockford",
+    "address": {
+      "streetAddress": "9346 Jefferson St",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.799831",
+      "longitude": "-89.229344"
+    }
+  },
+  {
+    "id": "toyota-0033",
+    "name": "Champion Toyota of Chicago",
+    "address": {
+      "streetAddress": "5683 Center Ave",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.979623",
+      "longitude": "-87.692582"
+    }
+  },
+  {
+    "id": "toyota-0034",
+    "name": "Sunset Toyota of Chicago",
+    "address": {
+      "streetAddress": "9137 Elm Drive",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.217503",
+      "longitude": "-90.103461"
+    }
+  },
+  {
+    "id": "toyota-0035",
+    "name": "Park Toyota of Indianapolis",
+    "address": {
+      "streetAddress": "1994 Madison Ave",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.434059",
+      "longitude": "-87.818173"
+    }
+  },
+  {
+    "id": "toyota-0036",
+    "name": "Sunset Toyota of South Bend",
+    "address": {
+      "streetAddress": "9088 Madison Blvd",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.800211",
+      "longitude": "-85.625240"
+    }
+  },
+  {
+    "id": "toyota-0037",
+    "name": "Prime Toyota of Green Bay",
+    "address": {
+      "streetAddress": "1957 Lincoln Way",
+      "addressLocality": "Green Bay",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "43.793026",
+      "longitude": "-88.030230"
+    }
+  },
+  {
+    "id": "toyota-0038",
+    "name": "Prestige Toyota of Naperville",
+    "address": {
+      "streetAddress": "9979 Center St",
+      "addressLocality": "Naperville",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.399532",
+      "longitude": "-88.981062"
+    }
+  },
+  {
+    "id": "toyota-0039",
+    "name": "Prestige Toyota of Dayton",
+    "address": {
+      "streetAddress": "7199 Madison Way",
+      "addressLocality": "Dayton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.481561",
+      "longitude": "-81.621686"
+    }
+  },
+  {
+    "id": "toyota-0040",
+    "name": "Champion Toyota of Erie",
+    "address": {
+      "streetAddress": "6005 Jefferson Ave",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "39.772557",
+      "longitude": "-78.059545"
+    }
+  },
+  {
+    "id": "toyota-0041",
+    "name": "Toyota Toyota of Akron",
+    "address": {
+      "streetAddress": "9405 Grand Blvd",
+      "addressLocality": "Akron",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.916291",
+      "longitude": "-83.230410"
+    }
+  },
+  {
+    "id": "toyota-0042",
+    "name": "Champion Toyota of Akron",
+    "address": {
+      "streetAddress": "3195 Washington St",
+      "addressLocality": "Akron",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.983382",
+      "longitude": "-82.851407"
+    }
+  },
+  {
+    "id": "toyota-0043",
+    "name": "Sunset Toyota of Waukesha",
+    "address": {
+      "streetAddress": "6005 Lincoln St",
+      "addressLocality": "Waukesha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "42.642963",
+      "longitude": "-89.082957"
+    }
+  },
+  {
+    "id": "toyota-0044",
+    "name": "Prestige Toyota of Grand Rapids",
+    "address": {
+      "streetAddress": "1282 Center Way",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.822854",
+      "longitude": "-86.358693"
+    }
+  },
+  {
+    "id": "toyota-0045",
+    "name": "Sunset Toyota of Milwaukee",
+    "address": {
+      "streetAddress": "5847 Grand Blvd",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.483688",
+      "longitude": "-89.302066"
+    }
+  },
+  {
+    "id": "toyota-0046",
+    "name": "Champion Toyota of Reading",
+    "address": {
+      "streetAddress": "2665 Main St",
+      "addressLocality": "Reading",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "39.717310",
+      "longitude": "-80.081328"
+    }
+  },
+  {
+    "id": "toyota-0047",
+    "name": "Prestige Toyota of Pittsburgh",
+    "address": {
+      "streetAddress": "8344 Lincoln St",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.487217",
+      "longitude": "-79.142599"
+    }
+  },
+  {
+    "id": "toyota-0048",
+    "name": "Auto Toyota of Scranton",
+    "address": {
+      "streetAddress": "7430 Oak Ave",
+      "addressLocality": "Scranton",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.891264",
+      "longitude": "-78.387672"
+    }
+  },
+  {
+    "id": "toyota-0049",
+    "name": "Crown Toyota of Kalamazoo",
+    "address": {
+      "streetAddress": "1577 Lincoln St",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.046461",
+      "longitude": "-86.382112"
+    }
+  },
+  {
+    "id": "toyota-0050",
+    "name": "Crown Toyota of Muncie",
+    "address": {
+      "streetAddress": "5551 Madison Ave",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.514840",
+      "longitude": "-85.675414"
+    }
+  },
+  {
+    "id": "toyota-0051",
+    "name": "Prime Toyota of Westland",
+    "address": {
+      "streetAddress": "5804 Elm Drive",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.671164",
+      "longitude": "-89.973902"
+    }
+  },
+  {
+    "id": "toyota-0052",
+    "name": "Valley Toyota of Philadelphia",
+    "address": {
+      "streetAddress": "1701 Lincoln Blvd",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.331780",
+      "longitude": "-75.286575"
+    }
+  },
+  {
+    "id": "toyota-0053",
+    "name": "Motor Toyota of Dayton",
+    "address": {
+      "streetAddress": "1782 Oak St",
+      "addressLocality": "Dayton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.603167",
+      "longitude": "-82.044326"
+    }
+  },
+  {
+    "id": "toyota-0054",
+    "name": "Toyota Toyota of Muncie",
+    "address": {
+      "streetAddress": "6674 Main Drive",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "37.983257",
+      "longitude": "-87.515612"
+    }
+  },
+  {
+    "id": "toyota-0055",
+    "name": "Auto Toyota of Waukesha",
+    "address": {
+      "streetAddress": "7454 Main Way",
+      "addressLocality": "Waukesha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "46.436489",
+      "longitude": "-89.242580"
+    }
+  },
+  {
+    "id": "toyota-0056",
+    "name": "Prestige Toyota of Columbus",
+    "address": {
+      "streetAddress": "6302 Oak Road",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.943549",
+      "longitude": "-84.133804"
+    }
+  },
+  {
+    "id": "toyota-0057",
+    "name": "Park Toyota of Grand Rapids",
+    "address": {
+      "streetAddress": "2613 Madison Blvd",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.191185",
+      "longitude": "-86.891558"
+    }
+  },
+  {
+    "id": "toyota-0058",
+    "name": "Auto Toyota of Philadelphia",
+    "address": {
+      "streetAddress": "1098 Jefferson Drive",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "42.179353",
+      "longitude": "-79.686385"
+    }
+  },
+  {
+    "id": "toyota-0059",
+    "name": "Sunset Toyota of Green Bay",
+    "address": {
+      "streetAddress": "8944 Washington Drive",
+      "addressLocality": "Green Bay",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "43.694008",
+      "longitude": "-91.426637"
+    }
+  },
+  {
+    "id": "toyota-0060",
+    "name": "Toyota Toyota of Cleveland",
+    "address": {
+      "streetAddress": "2459 Grand Ave",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.262927",
+      "longitude": "-80.624301"
+    }
+  },
+  {
+    "id": "toyota-0061",
+    "name": "Prime Toyota of Aurora",
+    "address": {
+      "streetAddress": "7835 Grand Road",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.242754",
+      "longitude": "-87.231382"
+    }
+  },
+  {
+    "id": "toyota-0062",
+    "name": "Toyota Toyota of Kenosha",
+    "address": {
+      "streetAddress": "7307 Elm Road",
+      "addressLocality": "Kenosha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "45.152084",
+      "longitude": "-87.131954"
+    }
+  },
+  {
+    "id": "toyota-0063",
+    "name": "Champion Toyota of Madison",
+    "address": {
+      "streetAddress": "7725 Oak Ave",
+      "addressLocality": "Madison",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.217967",
+      "longitude": "-89.737996"
+    }
+  },
+  {
+    "id": "toyota-0064",
+    "name": "Champion Toyota of Grand Rapids",
+    "address": {
+      "streetAddress": "4421 Oak Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.556438",
+      "longitude": "-85.607616"
+    }
+  },
+  {
+    "id": "toyota-0065",
+    "name": "Motor Toyota of Muncie",
+    "address": {
+      "streetAddress": "7820 Main Ave",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.006284",
+      "longitude": "-87.872332"
+    }
+  },
+  {
+    "id": "toyota-0066",
+    "name": "Crown Toyota of Ann Arbor",
+    "address": {
+      "streetAddress": "5145 Elm St",
+      "addressLocality": "Ann Arbor",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.434971",
+      "longitude": "-86.453956"
+    }
+  },
+  {
+    "id": "toyota-0067",
+    "name": "Motor Toyota of Bloomington",
+    "address": {
+      "streetAddress": "2862 Elm Drive",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "37.818502",
+      "longitude": "-87.340252"
+    }
+  },
+  {
+    "id": "toyota-0068",
+    "name": "Valley Toyota of Dayton",
+    "address": {
+      "streetAddress": "4730 Lincoln Road",
+      "addressLocality": "Dayton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.471188",
+      "longitude": "-84.125686"
+    }
+  },
+  {
+    "id": "toyota-0069",
+    "name": "Motor Toyota of Allentown",
+    "address": {
+      "streetAddress": "8882 Park Blvd",
+      "addressLocality": "Allentown",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.023967",
+      "longitude": "-76.828615"
+    }
+  },
+  {
+    "id": "toyota-0070",
+    "name": "Champion Toyota of Youngstown",
+    "address": {
+      "streetAddress": "1122 Oak Blvd",
+      "addressLocality": "Youngstown",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.129847",
+      "longitude": "-82.453854"
+    }
+  },
+  {
+    "id": "toyota-0071",
+    "name": "Auto Toyota of Pittsburgh",
+    "address": {
+      "streetAddress": "7977 Park Blvd",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "42.263301",
+      "longitude": "-77.372998"
+    }
+  },
+  {
+    "id": "toyota-0072",
+    "name": "Prestige Toyota of Milwaukee",
+    "address": {
+      "streetAddress": "5078 Center Road",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "43.928710",
+      "longitude": "-89.885715"
+    }
+  },
+  {
+    "id": "toyota-0073",
+    "name": "Sunset Toyota of Milwaukee",
+    "address": {
+      "streetAddress": "9936 Elm Road",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "45.619488",
+      "longitude": "-88.644844"
+    }
+  },
+  {
+    "id": "toyota-0074",
+    "name": "Auto Toyota of Allentown",
+    "address": {
+      "streetAddress": "7409 Lincoln Blvd",
+      "addressLocality": "Allentown",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.629319",
+      "longitude": "-77.859401"
+    }
+  },
+  {
+    "id": "toyota-0075",
+    "name": "Crown Toyota of Rockford",
+    "address": {
+      "streetAddress": "7240 Elm Way",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.393291",
+      "longitude": "-90.769431"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+diff --git a/node_modules/@alloc/quick-lru/package.json b/node_modules/@alloc/quick-lru/package.json
+index 21f1072..e6f77c3 100644
+--- a/node_modules/@alloc/quick-lru/package.json
++++ b/node_modules/@alloc/quick-lru/package.json
+@@ -10,6 +10,7 @@
+ 		"email": "sindresorhus@gmail.com",
+ 		"url": "https://sindresorhus.com"
+ 	},
++	"main": "index.js",
+ 	"engines": {
+ 		"node": ">=10"
+ 	},

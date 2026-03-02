@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "ford-0001",
+    "name": "Pat Ford of Joliet",
+    "address": {
+      "streetAddress": "8556 Oak Drive",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "42.208564",
+      "longitude": "-89.516636"
+    }
+  },
+  {
+    "id": "ford-0002",
+    "name": "Reliable Ford of Kalamazoo",
+    "address": {
+      "streetAddress": "5948 Elm Drive",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.958007",
+      "longitude": "-83.428770"
+    }
+  },
+  {
+    "id": "ford-0003",
+    "name": "Reliable Ford of Joliet",
+    "address": {
+      "streetAddress": "8382 Lincoln Way",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.344614",
+      "longitude": "-87.458041"
+    }
+  },
+  {
+    "id": "ford-0004",
+    "name": "Ray Ford of Westland",
+    "address": {
+      "streetAddress": "2177 Elm Blvd",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.775869",
+      "longitude": "-90.039988"
+    }
+  },
+  {
+    "id": "ford-0005",
+    "name": "Reliable Ford of Evansville",
+    "address": {
+      "streetAddress": "9952 Madison Ave",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.148025",
+      "longitude": "-87.882798"
+    }
+  },
+  {
+    "id": "ford-0006",
+    "name": "Dave Ford of Terre Haute",
+    "address": {
+      "streetAddress": "9456 Elm Ave",
+      "addressLocality": "Terre Haute",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.356871",
+      "longitude": "-87.267333"
+    }
+  },
+  {
+    "id": "ford-0007",
+    "name": "Jack Ford of Springfield",
+    "address": {
+      "streetAddress": "7573 Elm Road",
+      "addressLocality": "Springfield",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "39.934083",
+      "longitude": "-90.961201"
+    }
+  },
+  {
+    "id": "ford-0008",
+    "name": "Jack Ford of Chicago",
+    "address": {
+      "streetAddress": "9498 Elm Ave",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.123154",
+      "longitude": "-87.075857"
+    }
+  },
+  {
+    "id": "ford-0009",
+    "name": "Valley Ford of Springfield",
+    "address": {
+      "streetAddress": "2670 Oak Road",
+      "addressLocality": "Springfield",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "40.482825",
+      "longitude": "-90.229868"
+    }
+  },
+  {
+    "id": "ford-0010",
+    "name": "Valley Ford of Kansas City",
+    "address": {
+      "streetAddress": "3325 Oak Way",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "40.265524",
+      "longitude": "-91.787805"
+    }
+  },
+  {
+    "id": "ford-0011",
+    "name": "Ken Ford of Lansing",
+    "address": {
+      "streetAddress": "7650 Oak Road",
+      "addressLocality": "Lansing",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.503507",
+      "longitude": "-88.402176"
+    }
+  },
+  {
+    "id": "ford-0012",
+    "name": "Reliable Ford of Bloomington",
+    "address": {
+      "streetAddress": "5163 Center Ave",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.398910",
+      "longitude": "-85.479427"
+    }
+  },
+  {
+    "id": "ford-0013",
+    "name": "Jack Ford of Muncie",
+    "address": {
+      "streetAddress": "4801 Center Road",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.715271",
+      "longitude": "-85.793250"
+    }
+  },
+  {
+    "id": "ford-0014",
+    "name": "Bob Ford of Lexington",
+    "address": {
+      "streetAddress": "8433 Madison St",
+      "addressLocality": "Lexington",
+      "addressRegion": "KY"
+    },
+    "geo": {
+      "latitude": "37.890887",
+      "longitude": "-83.996272"
+    }
+  },
+  {
+    "id": "ford-0015",
+    "name": "Valley Ford of Flint",
+    "address": {
+      "streetAddress": "8927 Washington Ave",
+      "addressLocality": "Flint",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.318616",
+      "longitude": "-84.327312"
+    }
+  },
+  {
+    "id": "ford-0016",
+    "name": "Jim Ford of Champaign",
+    "address": {
+      "streetAddress": "3259 Grand Way",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.893568",
+      "longitude": "-91.461863"
+    }
+  },
+  {
+    "id": "ford-0017",
+    "name": "Jack Ford of Terre Haute",
+    "address": {
+      "streetAddress": "8129 Washington Blvd",
+      "addressLocality": "Terre Haute",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.358120",
+      "longitude": "-85.625479"
+    }
+  },
+  {
+    "id": "ford-0018",
+    "name": "Carl Ford of Reading",
+    "address": {
+      "streetAddress": "3328 Center St",
+      "addressLocality": "Reading",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.307678",
+      "longitude": "-77.483457"
+    }
+  },
+  {
+    "id": "ford-0019",
+    "name": "Bob Ford of Youngstown",
+    "address": {
+      "streetAddress": "8743 Oak Ave",
+      "addressLocality": "Youngstown",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.519120",
+      "longitude": "-84.348539"
+    }
+  },
+  {
+    "id": "ford-0020",
+    "name": "Chet Ford of Dearborn",
+    "address": {
+      "streetAddress": "5693 Oak St",
+      "addressLocality": "Dearborn",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.138952",
+      "longitude": "-86.730727"
+    }
+  },
+  {
+    "id": "ford-0021",
+    "name": "Valley Ford of Springfield",
+    "address": {
+      "streetAddress": "3030 Grand Way",
+      "addressLocality": "Springfield",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.724439",
+      "longitude": "-91.310625"
+    }
+  },
+  {
+    "id": "ford-0022",
+    "name": "Jack Ford of Westland",
+    "address": {
+      "streetAddress": "2090 Center Ave",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.910676",
+      "longitude": "-84.181899"
+    }
+  },
+  {
+    "id": "ford-0023",
+    "name": "Reliable Ford of Aurora",
+    "address": {
+      "streetAddress": "8599 Center Drive",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.854922",
+      "longitude": "-89.030962"
+    }
+  },
+  {
+    "id": "ford-0024",
+    "name": "Jack Ford of Westland",
+    "address": {
+      "streetAddress": "2308 Center Drive",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "45.913611",
+      "longitude": "-85.209993"
+    }
+  },
+  {
+    "id": "ford-0025",
+    "name": "Dave Ford of Muncie",
+    "address": {
+      "streetAddress": "5785 Washington Blvd",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.259559",
+      "longitude": "-87.727726"
+    }
+  },
+  {
+    "id": "ford-0026",
+    "name": "Pat Ford of Westland",
+    "address": {
+      "streetAddress": "3945 Washington Ave",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.730859",
+      "longitude": "-87.793554"
+    }
+  },
+  {
+    "id": "ford-0027",
+    "name": "Pat Ford of Philadelphia",
+    "address": {
+      "streetAddress": "8234 Elm Road",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.695043",
+      "longitude": "-79.559883"
+    }
+  },
+  {
+    "id": "ford-0028",
+    "name": "Pat Ford of Evansville",
+    "address": {
+      "streetAddress": "7825 Washington Ave",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.182688",
+      "longitude": "-85.120843"
+    }
+  },
+  {
+    "id": "ford-0029",
+    "name": "Chet Ford of Cleveland",
+    "address": {
+      "streetAddress": "9541 Lincoln Way",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.533663",
+      "longitude": "-82.311046"
+    }
+  },
+  {
+    "id": "ford-0030",
+    "name": "Ray Ford of Toledo",
+    "address": {
+      "streetAddress": "2496 Washington Drive",
+      "addressLocality": "Toledo",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.889431",
+      "longitude": "-84.510569"
+    }
+  },
+  {
+    "id": "ford-0031",
+    "name": "Valley Ford of Springfield",
+    "address": {
+      "streetAddress": "2062 Main Blvd",
+      "addressLocality": "Springfield",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "39.639186",
+      "longitude": "-91.693431"
+    }
+  },
+  {
+    "id": "ford-0032",
+    "name": "Valley Ford of Milwaukee",
+    "address": {
+      "streetAddress": "3698 Elm Blvd",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "46.281886",
+      "longitude": "-90.823092"
+    }
+  },
+  {
+    "id": "ford-0033",
+    "name": "Mike Ford of Reading",
+    "address": {
+      "streetAddress": "5134 Grand Drive",
+      "addressLocality": "Reading",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.072744",
+      "longitude": "-76.009465"
+    }
+  },
+  {
+    "id": "ford-0034",
+    "name": "Jack Ford of Lansing",
+    "address": {
+      "streetAddress": "7626 Oak Drive",
+      "addressLocality": "Lansing",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "45.385455",
+      "longitude": "-83.883007"
+    }
+  },
+  {
+    "id": "ford-0035",
+    "name": "Ken Ford of Evansville",
+    "address": {
+      "streetAddress": "5141 Washington Blvd",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.832792",
+      "longitude": "-85.930581"
+    }
+  },
+  {
+    "id": "ford-0036",
+    "name": "Chet Ford of Kansas City",
+    "address": {
+      "streetAddress": "6372 Oak Road",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "39.930790",
+      "longitude": "-92.822341"
+    }
+  },
+  {
+    "id": "ford-0037",
+    "name": "Ray Ford of St. Louis",
+    "address": {
+      "streetAddress": "4614 Madison Ave",
+      "addressLocality": "St. Louis",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "37.265533",
+      "longitude": "-95.466905"
+    }
+  },
+  {
+    "id": "ford-0038",
+    "name": "Jack Ford of Aurora",
+    "address": {
+      "streetAddress": "6437 Main Blvd",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.880096",
+      "longitude": "-91.440882"
+    }
+  },
+  {
+    "id": "ford-0039",
+    "name": "Mike Ford of Rockford",
+    "address": {
+      "streetAddress": "2050 Center Way",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.407999",
+      "longitude": "-88.463955"
+    }
+  },
+  {
+    "id": "ford-0040",
+    "name": "Al Ford of Allentown",
+    "address": {
+      "streetAddress": "8063 Washington Way",
+      "addressLocality": "Allentown",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.777207",
+      "longitude": "-79.510428"
+    }
+  },
+  {
+    "id": "ford-0041",
+    "name": "Jack Ford of Akron",
+    "address": {
+      "streetAddress": "4032 Jefferson Way",
+      "addressLocality": "Akron",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.172284",
+      "longitude": "-84.145042"
+    }
+  },
+  {
+    "id": "ford-0042",
+    "name": "Reliable Ford of Erie",
+    "address": {
+      "streetAddress": "3244 Park Ave",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.663729",
+      "longitude": "-77.889532"
+    }
+  },
+  {
+    "id": "ford-0043",
+    "name": "Ray Ford of Harrisburg",
+    "address": {
+      "streetAddress": "2571 Jefferson Drive",
+      "addressLocality": "Harrisburg",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.647155",
+      "longitude": "-74.933667"
+    }
+  },
+  {
+    "id": "ford-0044",
+    "name": "Jim Ford of Kalamazoo",
+    "address": {
+      "streetAddress": "6637 Washington Drive",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.803568",
+      "longitude": "-85.593231"
+    }
+  },
+  {
+    "id": "ford-0045",
+    "name": "Ken Ford of Flint",
+    "address": {
+      "streetAddress": "6053 Elm Drive",
+      "addressLocality": "Flint",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.641221",
+      "longitude": "-84.191767"
+    }
+  },
+  {
+    "id": "ford-0046",
+    "name": "Valley Ford of Milwaukee",
+    "address": {
+      "streetAddress": "3404 Main St",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "43.257416",
+      "longitude": "-91.374765"
+    }
+  },
+  {
+    "id": "ford-0047",
+    "name": "Chet Ford of Green Bay",
+    "address": {
+      "streetAddress": "1335 Main Drive",
+      "addressLocality": "Green Bay",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "46.617863",
+      "longitude": "-92.327527"
+    }
+  },
+  {
+    "id": "ford-0048",
+    "name": "Pat Ford of Bloomington",
+    "address": {
+      "streetAddress": "4110 Madison Road",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "37.897355",
+      "longitude": "-87.030451"
+    }
+  },
+  {
+    "id": "ford-0049",
+    "name": "Chet Ford of South Bend",
+    "address": {
+      "streetAddress": "1404 Madison St",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.004831",
+      "longitude": "-87.098636"
+    }
+  },
+  {
+    "id": "ford-0050",
+    "name": "Pat Ford of Pittsburgh",
+    "address": {
+      "streetAddress": "7888 Main Road",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.401484",
+      "longitude": "-79.014196"
+    }
+  },
+  {
+    "id": "ford-0051",
+    "name": "Carl Ford of Youngstown",
+    "address": {
+      "streetAddress": "8037 Oak Ave",
+      "addressLocality": "Youngstown",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.469842",
+      "longitude": "-84.650093"
+    }
+  },
+  {
+    "id": "ford-0052",
+    "name": "Valley Ford of Appleton",
+    "address": {
+      "streetAddress": "1077 Elm Way",
+      "addressLocality": "Appleton",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "46.211172",
+      "longitude": "-87.334515"
+    }
+  },
+  {
+    "id": "ford-0053",
+    "name": "Mike Ford of Indianapolis",
+    "address": {
+      "streetAddress": "8973 Grand Way",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.021684",
+      "longitude": "-87.614259"
+    }
+  },
+  {
+    "id": "ford-0054",
+    "name": "Dave Ford of South Bend",
+    "address": {
+      "streetAddress": "8051 Jefferson Road",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.477275",
+      "longitude": "-86.654782"
+    }
+  },
+  {
+    "id": "ford-0055",
+    "name": "Chet Ford of Waukesha",
+    "address": {
+      "streetAddress": "2179 Main Road",
+      "addressLocality": "Waukesha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "43.106924",
+      "longitude": "-87.965133"
+    }
+  },
+  {
+    "id": "ford-0056",
+    "name": "Chet Ford of Philadelphia",
+    "address": {
+      "streetAddress": "4429 Grand Way",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.056785",
+      "longitude": "-75.870115"
+    }
+  },
+  {
+    "id": "ford-0057",
+    "name": "Mike Ford of Springfield",
+    "address": {
+      "streetAddress": "8732 Oak Drive",
+      "addressLocality": "Springfield",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "38.532153",
+      "longitude": "-92.890162"
+    }
+  },
+  {
+    "id": "ford-0058",
+    "name": "Al Ford of Columbus",
+    "address": {
+      "streetAddress": "8312 Madison Drive",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.462965",
+      "longitude": "-80.553457"
+    }
+  },
+  {
+    "id": "ford-0059",
+    "name": "Ray Ford of Grand Rapids",
+    "address": {
+      "streetAddress": "8667 Jefferson Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.734279",
+      "longitude": "-83.411748"
+    }
+  },
+  {
+    "id": "ford-0060",
+    "name": "Carl Ford of St. Louis",
+    "address": {
+      "streetAddress": "7787 Park Blvd",
+      "addressLocality": "St. Louis",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "36.640575",
+      "longitude": "-90.880382"
+    }
+  },
+  {
+    "id": "ford-0061",
+    "name": "Ray Ford of Reading",
+    "address": {
+      "streetAddress": "8424 Washington Ave",
+      "addressLocality": "Reading",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "39.881330",
+      "longitude": "-75.662784"
+    }
+  },
+  {
+    "id": "ford-0062",
+    "name": "Ray Ford of Westland",
+    "address": {
+      "streetAddress": "3001 Madison Ave",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "45.248358",
+      "longitude": "-89.679082"
+    }
+  },
+  {
+    "id": "ford-0063",
+    "name": "Dave Ford of Waukesha",
+    "address": {
+      "streetAddress": "3734 Main St",
+      "addressLocality": "Waukesha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.247330",
+      "longitude": "-87.086480"
+    }
+  },
+  {
+    "id": "ford-0064",
+    "name": "Pat Ford of Indianapolis",
+    "address": {
+      "streetAddress": "6036 Main Blvd",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.850025",
+      "longitude": "-87.645228"
+    }
+  },
+  {
+    "id": "ford-0065",
+    "name": "Reliable Ford of Rockford",
+    "address": {
+      "streetAddress": "1106 Jefferson Road",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.231728",
+      "longitude": "-89.106851"
+    }
+  },
+  {
+    "id": "ford-0066",
+    "name": "Bob Ford of Westland",
+    "address": {
+      "streetAddress": "8635 Elm Drive",
+      "addressLocality": "Westland",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.818133",
+      "longitude": "-85.912080"
+    }
+  },
+  {
+    "id": "ford-0067",
+    "name": "Pat Ford of Waukesha",
+    "address": {
+      "streetAddress": "7437 Oak Way",
+      "addressLocality": "Waukesha",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.545962",
+      "longitude": "-91.880322"
+    }
+  },
+  {
+    "id": "ford-0068",
+    "name": "Al Ford of Lexington",
+    "address": {
+      "streetAddress": "4648 Center St",
+      "addressLocality": "Lexington",
+      "addressRegion": "KY"
+    },
+    "geo": {
+      "latitude": "38.142780",
+      "longitude": "-83.226183"
+    }
+  },
+  {
+    "id": "ford-0069",
+    "name": "Pat Ford of Philadelphia",
+    "address": {
+      "streetAddress": "2354 Grand Blvd",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.550021",
+      "longitude": "-76.388100"
+    }
+  },
+  {
+    "id": "ford-0070",
+    "name": "Carl Ford of Grand Rapids",
+    "address": {
+      "streetAddress": "6721 Madison Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.138090",
+      "longitude": "-84.897111"
+    }
+  },
+  {
+    "id": "ford-0071",
+    "name": "Jim Ford of Gary",
+    "address": {
+      "streetAddress": "1804 Main Ave",
+      "addressLocality": "Gary",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.663474",
+      "longitude": "-87.375207"
+    }
+  },
+  {
+    "id": "ford-0072",
+    "name": "Mike Ford of Toledo",
+    "address": {
+      "streetAddress": "5810 Madison Drive",
+      "addressLocality": "Toledo",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.278803",
+      "longitude": "-82.637295"
+    }
+  },
+  {
+    "id": "ford-0073",
+    "name": "Bob Ford of Akron",
+    "address": {
+      "streetAddress": "9298 Oak Ave",
+      "addressLocality": "Akron",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.679601",
+      "longitude": "-81.551760"
+    }
+  },
+  {
+    "id": "ford-0074",
+    "name": "Bob Ford of Madison",
+    "address": {
+      "streetAddress": "1731 Center Drive",
+      "addressLocality": "Madison",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "44.089793",
+      "longitude": "-89.365255"
+    }
+  },
+  {
+    "id": "ford-0075",
+    "name": "Mike Ford of Lansing",
+    "address": {
+      "streetAddress": "6753 Elm Ave",
+      "addressLocality": "Lansing",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "43.853205",
+      "longitude": "-87.615186"
+    }
+  },
+  {
+    "id": "ford-0076",
+    "name": "Chet Ford of Cincinnati",
+    "address": {
+      "streetAddress": "9141 Lincoln Road",
+      "addressLocality": "Cincinnati",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.673349",
+      "longitude": "-80.756134"
+    }
+  },
+  {
+    "id": "ford-0077",
+    "name": "Valley Ford of Columbus",
+    "address": {
+      "streetAddress": "1682 Madison Drive",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.880320",
+      "longitude": "-81.950694"
+    }
+  },
+  {
+    "id": "ford-0078",
+    "name": "Carl Ford of Canton",
+    "address": {
+      "streetAddress": "2881 Main Drive",
+      "addressLocality": "Canton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.951626",
+      "longitude": "-84.207801"
+    }
+  },
+  {
+    "id": "ford-0079",
+    "name": "Dave Ford of Dayton",
+    "address": {
+      "streetAddress": "8364 Park Way",
+      "addressLocality": "Dayton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.074803",
+      "longitude": "-81.953462"
+    }
+  },
+  {
+    "id": "ford-0080",
+    "name": "Jim Ford of Springfield",
+    "address": {
+      "streetAddress": "5733 Main Blvd",
+      "addressLocality": "Springfield",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.049969",
+      "longitude": "-88.148655"
+    }
+  },
+  {
+    "id": "ford-0081",
+    "name": "Mike Ford of Ann Arbor",
+    "address": {
+      "streetAddress": "9026 Oak Ave",
+      "addressLocality": "Ann Arbor",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.675419",
+      "longitude": "-87.891525"
+    }
+  },
+  {
+    "id": "ford-0082",
+    "name": "Valley Ford of Ann Arbor",
+    "address": {
+      "streetAddress": "1312 Park Ave",
+      "addressLocality": "Ann Arbor",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.141228",
+      "longitude": "-84.429915"
+    }
+  },
+  {
+    "id": "ford-0083",
+    "name": "Dave Ford of Columbia",
+    "address": {
+      "streetAddress": "3105 Elm Drive",
+      "addressLocality": "Columbia",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "37.672648",
+      "longitude": "-92.602378"
+    }
+  },
+  {
+    "id": "ford-0084",
+    "name": "Valley Ford of Philadelphia",
+    "address": {
+      "streetAddress": "1570 Washington Way",
+      "addressLocality": "Philadelphia",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "41.205362",
+      "longitude": "-79.598547"
+    }
+  },
+  {
+    "id": "ford-0085",
+    "name": "Chet Ford of Grand Rapids",
+    "address": {
+      "streetAddress": "9404 Center Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.033972",
+      "longitude": "-85.441076"
+    }
+  },
+  {
+    "id": "ford-0086",
+    "name": "Valley Ford of Bowling Green",
+    "address": {
+      "streetAddress": "6540 Oak Blvd",
+      "addressLocality": "Bowling Green",
+      "addressRegion": "KY"
+    },
+    "geo": {
+      "latitude": "38.182118",
+      "longitude": "-87.305266"
+    }
+  },
+  {
+    "id": "ford-0087",
+    "name": "Mike Ford of Lansing",
+    "address": {
+      "streetAddress": "9988 Park Blvd",
+      "addressLocality": "Lansing",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.967334",
+      "longitude": "-88.709806"
+    }
+  },
+  {
+    "id": "ford-0088",
+    "name": "Ray Ford of Cincinnati",
+    "address": {
+      "streetAddress": "8975 Washington Road",
+      "addressLocality": "Cincinnati",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.510322",
+      "longitude": "-80.893147"
+    }
+  },
+  {
+    "id": "ford-0089",
+    "name": "Al Ford of Aurora",
+    "address": {
+      "streetAddress": "6721 Jefferson Way",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.435378",
+      "longitude": "-90.737579"
+    }
+  },
+  {
+    "id": "ford-0090",
+    "name": "Chet Ford of Youngstown",
+    "address": {
+      "streetAddress": "1378 Jefferson Way",
+      "addressLocality": "Youngstown",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "39.997533",
+      "longitude": "-81.830525"
+    }
+  },
+  {
+    "id": "ford-0091",
+    "name": "Chet Ford of Paducah",
+    "address": {
+      "streetAddress": "2064 Elm Blvd",
+      "addressLocality": "Paducah",
+      "addressRegion": "KY"
+    },
+    "geo": {
+      "latitude": "36.677264",
+      "longitude": "-87.337225"
+    }
+  },
+  {
+    "id": "ford-0092",
+    "name": "Bob Ford of Muncie",
+    "address": {
+      "streetAddress": "9839 Lincoln St",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.355695",
+      "longitude": "-87.863425"
+    }
+  },
+  {
+    "id": "ford-0093",
+    "name": "Dave Ford of Youngstown",
+    "address": {
+      "streetAddress": "8988 Washington Road",
+      "addressLocality": "Youngstown",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.604113",
+      "longitude": "-84.098466"
+    }
+  },
+  {
+    "id": "ford-0094",
+    "name": "Reliable Ford of Gary",
+    "address": {
+      "streetAddress": "9621 Lincoln St",
+      "addressLocality": "Gary",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "37.804283",
+      "longitude": "-86.841411"
+    }
+  },
+  {
+    "id": "ford-0095",
+    "name": "Jim Ford of Muncie",
+    "address": {
+      "streetAddress": "4003 Elm Drive",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.089047",
+      "longitude": "-85.953167"
+    }
+  },
+  {
+    "id": "ford-0096",
+    "name": "Carl Ford of Pittsburgh",
+    "address": {
+      "streetAddress": "6608 Washington Drive",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.937980",
+      "longitude": "-76.387195"
+    }
+  },
+  {
+    "id": "ford-0097",
+    "name": "Reliable Ford of Erie",
+    "address": {
+      "streetAddress": "5285 Oak Ave",
+      "addressLocality": "Erie",
+      "addressRegion": "PA"
+    },
+    "geo": {
+      "latitude": "40.508070",
+      "longitude": "-77.679637"
+    }
+  },
+  {
+    "id": "ford-0098",
+    "name": "Dave Ford of Owensboro",
+    "address": {
+      "streetAddress": "5885 Jefferson Ave",
+      "addressLocality": "Owensboro",
+      "addressRegion": "KY"
+    },
+    "geo": {
+      "latitude": "37.251635",
+      "longitude": "-86.903359"
+    }
+  },
+  {
+    "id": "ford-0099",
+    "name": "Carl Ford of Green Bay",
+    "address": {
+      "streetAddress": "1868 Center Ave",
+      "addressLocality": "Green Bay",
+      "addressRegion": "WI"
+    },
+    "geo": {
+      "latitude": "42.859153",
+      "longitude": "-87.618601"
+    }
+  },
+  {
+    "id": "ford-0100",
+    "name": "Ray Ford of Jefferson City",
+    "address": {
+      "streetAddress": "4148 Center Blvd",
+      "addressLocality": "Jefferson City",
+      "addressRegion": "MO"
+    },
+    "geo": {
+      "latitude": "37.778162",
+      "longitude": "-93.481486"
+    }
+  }
+]

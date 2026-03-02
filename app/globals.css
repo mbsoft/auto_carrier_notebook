@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1E4865;
+  --color-dealer: #ea4335;
+  --color-auction: #1cc117;
+  --color-route: #cf9ae2;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for form panels */
+.max-h-48::-webkit-scrollbar {
+  width: 4px;
+}
+.max-h-48::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 2px;
+}
+
+/* Table row hover effect */
+table tbody tr {
+  transition: background-color 0.15s ease;
+}

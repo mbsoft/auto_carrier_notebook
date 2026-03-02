@@ -1,0 +1,652 @@
+[
+  {
+    "id": "acura-0001",
+    "name": "North Acura of Peoria",
+    "address": {
+      "streetAddress": "4843 Elm Road",
+      "addressLocality": "Peoria",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.625374",
+      "longitude": "-87.288150"
+    }
+  },
+  {
+    "id": "acura-0002",
+    "name": "Lakeshore Acura of Evansville",
+    "address": {
+      "streetAddress": "1410 Elm Way",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.418853",
+      "longitude": "-86.872501"
+    }
+  },
+  {
+    "id": "acura-0003",
+    "name": "Metro Acura of Kalamazoo",
+    "address": {
+      "streetAddress": "5568 Washington Blvd",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "48.029374",
+      "longitude": "-85.219710"
+    }
+  },
+  {
+    "id": "acura-0004",
+    "name": "Crown Acura of Fort Wayne",
+    "address": {
+      "streetAddress": "6646 Grand Drive",
+      "addressLocality": "Fort Wayne",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.424357",
+      "longitude": "-86.678089"
+    }
+  },
+  {
+    "id": "acura-0005",
+    "name": "Miller Acura of Canton",
+    "address": {
+      "streetAddress": "4143 Madison Way",
+      "addressLocality": "Canton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.906285",
+      "longitude": "-84.466258"
+    }
+  },
+  {
+    "id": "acura-0006",
+    "name": "Eastside Acura of Evansville",
+    "address": {
+      "streetAddress": "6608 Elm Road",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "37.896458",
+      "longitude": "-85.231071"
+    }
+  },
+  {
+    "id": "acura-0007",
+    "name": "Miller Acura of Joliet",
+    "address": {
+      "streetAddress": "9182 Main St",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.818866",
+      "longitude": "-88.693263"
+    }
+  },
+  {
+    "id": "acura-0008",
+    "name": "Metro Acura of Evansville",
+    "address": {
+      "streetAddress": "3000 Elm Drive",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.065565",
+      "longitude": "-86.621930"
+    }
+  },
+  {
+    "id": "acura-0009",
+    "name": "Westside Acura of Rockford",
+    "address": {
+      "streetAddress": "5380 Grand Drive",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.437539",
+      "longitude": "-88.115254"
+    }
+  },
+  {
+    "id": "acura-0010",
+    "name": "South Acura of Toledo",
+    "address": {
+      "streetAddress": "9194 Main Way",
+      "addressLocality": "Toledo",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.941860",
+      "longitude": "-82.906310"
+    }
+  },
+  {
+    "id": "acura-0011",
+    "name": "Eastside Acura of Muncie",
+    "address": {
+      "streetAddress": "7125 Madison St",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.422990",
+      "longitude": "-87.780481"
+    }
+  },
+  {
+    "id": "acura-0012",
+    "name": "North Acura of Evansville",
+    "address": {
+      "streetAddress": "4133 Elm Ave",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.628400",
+      "longitude": "-85.533977"
+    }
+  },
+  {
+    "id": "acura-0013",
+    "name": "South Acura of Indianapolis",
+    "address": {
+      "streetAddress": "6406 Jefferson Blvd",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.041975",
+      "longitude": "-85.217976"
+    }
+  },
+  {
+    "id": "acura-0014",
+    "name": "Lakeshore Acura of Champaign",
+    "address": {
+      "streetAddress": "1483 Main Ave",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.210261",
+      "longitude": "-90.814287"
+    }
+  },
+  {
+    "id": "acura-0015",
+    "name": "North Acura of Evansville",
+    "address": {
+      "streetAddress": "2060 Main Way",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.042931",
+      "longitude": "-87.913124"
+    }
+  },
+  {
+    "id": "acura-0016",
+    "name": "Central Acura of Grand Rapids",
+    "address": {
+      "streetAddress": "8563 Madison Road",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.043455",
+      "longitude": "-88.053518"
+    }
+  },
+  {
+    "id": "acura-0017",
+    "name": "Tony Acura of Rockford",
+    "address": {
+      "streetAddress": "5972 Main Drive",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "42.081277",
+      "longitude": "-89.366278"
+    }
+  },
+  {
+    "id": "acura-0018",
+    "name": "North Acura of Dearborn",
+    "address": {
+      "streetAddress": "3489 Elm St",
+      "addressLocality": "Dearborn",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "47.464357",
+      "longitude": "-89.906690"
+    }
+  },
+  {
+    "id": "acura-0019",
+    "name": "Westside Acura of Dearborn",
+    "address": {
+      "streetAddress": "5030 Elm Way",
+      "addressLocality": "Dearborn",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "42.282575",
+      "longitude": "-87.553915"
+    }
+  },
+  {
+    "id": "acura-0020",
+    "name": "Miller Acura of Muncie",
+    "address": {
+      "streetAddress": "3904 Elm St",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.689277",
+      "longitude": "-86.949428"
+    }
+  },
+  {
+    "id": "acura-0021",
+    "name": "Miller Acura of Kalamazoo",
+    "address": {
+      "streetAddress": "3555 Grand St",
+      "addressLocality": "Kalamazoo",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "45.370650",
+      "longitude": "-84.327505"
+    }
+  },
+  {
+    "id": "acura-0022",
+    "name": "Westside Acura of Grand Rapids",
+    "address": {
+      "streetAddress": "4414 Washington Drive",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "46.317011",
+      "longitude": "-87.335329"
+    }
+  },
+  {
+    "id": "acura-0023",
+    "name": "Lakeshore Acura of Naperville",
+    "address": {
+      "streetAddress": "8427 Lincoln Ave",
+      "addressLocality": "Naperville",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "42.365578",
+      "longitude": "-87.315056"
+    }
+  },
+  {
+    "id": "acura-0024",
+    "name": "Westside Acura of Grand Rapids",
+    "address": {
+      "streetAddress": "3228 Lincoln St",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "45.093142",
+      "longitude": "-90.047734"
+    }
+  },
+  {
+    "id": "acura-0025",
+    "name": "South Acura of Evansville",
+    "address": {
+      "streetAddress": "8639 Washington Road",
+      "addressLocality": "Evansville",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.152586",
+      "longitude": "-86.348572"
+    }
+  },
+  {
+    "id": "acura-0026",
+    "name": "Crown Acura of Dayton",
+    "address": {
+      "streetAddress": "5296 Center St",
+      "addressLocality": "Dayton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.953452",
+      "longitude": "-83.622451"
+    }
+  },
+  {
+    "id": "acura-0027",
+    "name": "Metro Acura of South Bend",
+    "address": {
+      "streetAddress": "2979 Oak Way",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.465679",
+      "longitude": "-87.467344"
+    }
+  },
+  {
+    "id": "acura-0028",
+    "name": "North Acura of Bloomington",
+    "address": {
+      "streetAddress": "2426 Washington Road",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.534587",
+      "longitude": "-86.242064"
+    }
+  },
+  {
+    "id": "acura-0029",
+    "name": "Westside Acura of Joliet",
+    "address": {
+      "streetAddress": "9689 Main Road",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.798515",
+      "longitude": "-88.683812"
+    }
+  },
+  {
+    "id": "acura-0030",
+    "name": "Crown Acura of Joliet",
+    "address": {
+      "streetAddress": "8964 Washington Blvd",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "42.286949",
+      "longitude": "-88.466923"
+    }
+  },
+  {
+    "id": "acura-0031",
+    "name": "Miller Acura of Bloomington",
+    "address": {
+      "streetAddress": "2609 Grand St",
+      "addressLocality": "Bloomington",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "38.599199",
+      "longitude": "-85.438041"
+    }
+  },
+  {
+    "id": "acura-0032",
+    "name": "Westside Acura of Toledo",
+    "address": {
+      "streetAddress": "2562 Jefferson Blvd",
+      "addressLocality": "Toledo",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.835799",
+      "longitude": "-81.379528"
+    }
+  },
+  {
+    "id": "acura-0033",
+    "name": "Westside Acura of Rockford",
+    "address": {
+      "streetAddress": "9126 Lincoln Road",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "40.025699",
+      "longitude": "-89.254073"
+    }
+  },
+  {
+    "id": "acura-0034",
+    "name": "Central Acura of South Bend",
+    "address": {
+      "streetAddress": "8683 Main St",
+      "addressLocality": "South Bend",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.361307",
+      "longitude": "-85.084640"
+    }
+  },
+  {
+    "id": "acura-0035",
+    "name": "Tony Acura of Champaign",
+    "address": {
+      "streetAddress": "1151 Grand St",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.147778",
+      "longitude": "-89.344857"
+    }
+  },
+  {
+    "id": "acura-0036",
+    "name": "South Acura of Cleveland",
+    "address": {
+      "streetAddress": "4322 Main Drive",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "40.154502",
+      "longitude": "-82.821197"
+    }
+  },
+  {
+    "id": "acura-0037",
+    "name": "Eastside Acura of Joliet",
+    "address": {
+      "streetAddress": "4391 Park Ave",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.442687",
+      "longitude": "-89.694472"
+    }
+  },
+  {
+    "id": "acura-0038",
+    "name": "Miller Acura of Grand Rapids",
+    "address": {
+      "streetAddress": "1374 Washington Ave",
+      "addressLocality": "Grand Rapids",
+      "addressRegion": "MI"
+    },
+    "geo": {
+      "latitude": "44.695711",
+      "longitude": "-87.726303"
+    }
+  },
+  {
+    "id": "acura-0039",
+    "name": "Westside Acura of Indianapolis",
+    "address": {
+      "streetAddress": "2637 Madison Way",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.816157",
+      "longitude": "-87.780096"
+    }
+  },
+  {
+    "id": "acura-0040",
+    "name": "South Acura of Canton",
+    "address": {
+      "streetAddress": "6527 Lincoln St",
+      "addressLocality": "Canton",
+      "addressRegion": "OH"
+    },
+    "geo": {
+      "latitude": "41.509525",
+      "longitude": "-82.992875"
+    }
+  },
+  {
+    "id": "acura-0041",
+    "name": "North Acura of Peoria",
+    "address": {
+      "streetAddress": "8027 Jefferson Ave",
+      "addressLocality": "Peoria",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.311092",
+      "longitude": "-90.922904"
+    }
+  },
+  {
+    "id": "acura-0042",
+    "name": "Eastside Acura of Terre Haute",
+    "address": {
+      "streetAddress": "8292 Center Drive",
+      "addressLocality": "Terre Haute",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "39.780015",
+      "longitude": "-87.867748"
+    }
+  },
+  {
+    "id": "acura-0043",
+    "name": "Crown Acura of Champaign",
+    "address": {
+      "streetAddress": "9678 Main Blvd",
+      "addressLocality": "Champaign",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "38.106198",
+      "longitude": "-87.908613"
+    }
+  },
+  {
+    "id": "acura-0044",
+    "name": "Central Acura of Naperville",
+    "address": {
+      "streetAddress": "5858 Park Ave",
+      "addressLocality": "Naperville",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.136949",
+      "longitude": "-90.200354"
+    }
+  },
+  {
+    "id": "acura-0045",
+    "name": "Miller Acura of Naperville",
+    "address": {
+      "streetAddress": "8921 Center Road",
+      "addressLocality": "Naperville",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "39.284479",
+      "longitude": "-87.983198"
+    }
+  },
+  {
+    "id": "acura-0046",
+    "name": "Central Acura of Rockford",
+    "address": {
+      "streetAddress": "9115 Grand St",
+      "addressLocality": "Rockford",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.572608",
+      "longitude": "-89.761434"
+    }
+  },
+  {
+    "id": "acura-0047",
+    "name": "Central Acura of Aurora",
+    "address": {
+      "streetAddress": "4751 Washington St",
+      "addressLocality": "Aurora",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "37.852818",
+      "longitude": "-90.976395"
+    }
+  },
+  {
+    "id": "acura-0048",
+    "name": "Tony Acura of Muncie",
+    "address": {
+      "streetAddress": "8769 Grand St",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "40.155114",
+      "longitude": "-85.555236"
+    }
+  },
+  {
+    "id": "acura-0049",
+    "name": "Miller Acura of Muncie",
+    "address": {
+      "streetAddress": "4837 Washington Blvd",
+      "addressLocality": "Muncie",
+      "addressRegion": "IN"
+    },
+    "geo": {
+      "latitude": "41.564883",
+      "longitude": "-86.042421"
+    }
+  },
+  {
+    "id": "acura-0050",
+    "name": "North Acura of Joliet",
+    "address": {
+      "streetAddress": "9596 Lincoln Way",
+      "addressLocality": "Joliet",
+      "addressRegion": "IL"
+    },
+    "geo": {
+      "latitude": "41.812086",
+      "longitude": "-87.812596"
+    }
+  }
+]
